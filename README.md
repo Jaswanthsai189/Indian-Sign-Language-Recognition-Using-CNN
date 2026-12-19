@@ -1,63 +1,49 @@
-
-# Indian Sign Language Recognition Using CNN
+# Sign Language Recognition Using CNN
 
 ## Project Overview
-
-This project recognizes Indian Sign Language hand gestures using a Convolutional Neural Network (CNN).
-
-It uses a webcam to capture hand gestures, predicts alphabet letters and converts the recognized letters into speech.
+This project recognizes Indian Sign Language (ISL) alphabet gestures using a Convolutional Neural Network (CNN). It uses a webcam to capture hand gestures, predicts the corresponding alphabet, and converts recognized letters into speech.
 
 ## Technologies Used
-
 - Python
+- TensorFlow and Keras
 - OpenCV
-- TensorFlow
-- CNN (Convolutional Neural Network)
 - NumPy
-- pyttsx3
+- CNN
+- pyttsx3 (Text-to-Speech)
 
-## Project Modules
+## Features
+- Real-time hand gesture recognition using a webcam.
+- Recognition of English alphabets A-Z.
+- CNN-based image classification.
+- Text-to-speech output.
+- Live prediction display.
 
-1. Dataset Collection
-2. CNN Model Training
-3. Real-Time Gesture Detection
-4. Text-to-Speech Conversion
-
-## Project Structure
-
-- collect_dataset.py - Collects hand gesture images.
-- train_model.py - Trains the CNN model.
-- main.py - Detects gestures and converts text into speech.
-- labels.txt - Stores trained alphabet labels.
-- model.h5 - Stores the trained model.
+## Project Files
+- `collect_dataset.py` – Collects hand gesture images.
+- `train_model.py` – Trains the CNN model.
+- `main.py` – Runs real-time sign language recognition.
+- `labels.txt` – Stores class labels.
+- `requirements.txt` – Lists required Python packages.
 
 ## Installation
 
-Install the required libraries:
+1. Clone this repository:
+   `git clone YOUR_REPOSITORY_URL`
 
-pip install -r requirements.txt
+2. Install dependencies:
+   `pip install -r requirements.txt`
 
-## How to Run
+3. Collect the dataset:
+   `python collect_dataset.py`
 
-Step 1: Collect gesture images
+4. Train the model:
+   `python train_model.py`
 
-python collect_dataset.py
+5. Run the application:
+   `python main.py`
 
-Step 2: Train the CNN model
-
-python train_model.py
-
-Step 3: Run real-time detection
-
-python main.py
-
-## Features
-
-- Real-time hand gesture recognition
-- Alphabet prediction
-- Sentence formation
-- Text-to-speech conversion
+## Note
+The trained model (`model.h5`) and dataset are not included in this repository. Generate them by following the steps above.
 
 ## Author
-
-Your Name
+Sign Language Recognition Using CNN
