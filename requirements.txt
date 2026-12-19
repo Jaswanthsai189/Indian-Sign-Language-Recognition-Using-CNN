@@ -1,0 +1,5 @@
+
+numpy<2
+opencv-python
+tensorflow>=2.15
+pyttsx3
